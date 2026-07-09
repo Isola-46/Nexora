@@ -1,0 +1,8 @@
+{
+  "name": "Nexora Crypto Platform",
+  "description": "Responsive hero section for Nexora crypto trading platform featuring video background and Framer Motion animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
